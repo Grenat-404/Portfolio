@@ -47,8 +47,7 @@
         </div>
         <figure class="project-cover reveal">
          <img src="../../assets/images/sae302-cover-isometrique.webp" alt="Illustration isométrique d'un carrefour urbain avec ambulance, bus, voitures, feux et passages piétons" width="740" height="493">
-         <figcaption class="competence-figure-caption">Illustration isométrique de couverture, distincte des captures réelles de l’application présentées ci-dessous.</figcaption>
-        </figure>
+         </figure>
       </div>
     </section>
     <section class="section section-muted">
@@ -60,43 +59,41 @@
  <a href="#competence-connecter">Compétence 2 · Connecter</a>
  <a href="#competence-programmer">Compétence 3 · Programmer</a>
  <a href="#captures">Captures de l’application</a>
- <a href="#limites">Preuves à compléter</a>
  <a href="#sources">Référentiel et sources</a>
 </aside>
         <article class="case-study-content prose competence-portfolio">
  <section id="presentation">
-  <p class="eyebrow">E-portfolio individuel · SAÉ 3.02</p>
-  <h2>Transformer une simulation de circulation en preuves de compétences</h2>
-  <p><strong>Projet :</strong> simulation de trafic routier communicante (2026), réalisée à l’IUT de Colmar dans le groupe <strong>Les Jurassic Pâte</strong>, avec Jacques Roulier. <strong>Mon rôle documenté :</strong> intégration des urgences, enrichissement du mode OSM, correctifs de circulation, ajout de la persistance SQLite et documentation.</p>
-  <p>Cette fiche suit les quatre rubriques demandées pour chaque compétence : <strong>situation professionnelle, AC du référentiel, analyse réflexive et traces vérifiables</strong>. Les commits cités sont associés au compte GitHub <code>Grenat-404</code>, avec l’auteur Git « Matthieu.D » ; l’ensemble du logiciel demeure un travail de binôme.</p>
-  <p>Les trois compétences retenues correspondent aux compétences ciblées de la SAÉ3.02 dans le <a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=118" target="_blank" rel="noopener noreferrer">programme national BUT Réseaux &amp; Télécommunications, page 118</a>.</p>
+  <p class="eyebrow">SAÉ 3.02 · e-portfolio</p>
+  <h2>Mon projet et les compétences mobilisées</h2>
+  <p>Réalisée en 2026 à l’IUT de Colmar avec Jacques Roulier (binôme <strong>Les Jurassic Pâte</strong>), cette SAÉ simule le trafic routier et le passage des secours. J’ai notamment travaillé sur les urgences, le mode OpenStreetMap, les corrections de circulation et la base SQLite.</p>
+  <p>J’analyse ci-dessous les trois compétences liées à la SAÉ3.02, à partir de situations vécues et de preuves GitHub. Elles figurent dans le <a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=118" target="_blank" rel="noopener noreferrer">programme national BUT Réseaux &amp; Télécommunications, page 118</a>.</p>
  </section>
  <section id="competence-administrer" class="competence-evidence">
    <p class="eyebrow">Compétence 1 · Référentiel BUT R&amp;T</p>
    <h2>Administrer les réseaux et l’Internet</h2>
-   <p class="competence-lead">Mobiliser le travail en équipe pour intégrer un projet existant, maintenir un code partagé et résoudre des problèmes techniques.</p>
+   
    <div class="competence-matrix">
-    <div class="competence-matrix-block"><h3>1. Contexte de la compétence &amp; situation professionnelle</h3><p>Dans le cadre du projet SAÉ3.02 réalisé en binôme avec Jacques Roulier, je devais intégrer des mécanismes de gestion des urgences dans une simulation de carrefour déjà développée à plusieurs mains. Il fallait conserver les comportements existants tout en ajoutant des possibilités d’intervention.</p><p>Il ne s’agissait pas d’administrer un réseau d’entreprise, mais d’une situation de collaboration et d’intégration de code, correspondant à l’AC de cette compétence ciblé par la SAÉ.</p></div>
+    <div class="competence-matrix-block"><h3>1. Contexte de la compétence &amp; situation professionnelle</h3><p>Dans le cadre du projet SAÉ3.02 réalisé en binôme avec Jacques Roulier, je devais intégrer des mécanismes de gestion des urgences dans une simulation de carrefour déjà développée à plusieurs mains. Il fallait conserver les comportements existants tout en ajoutant des possibilités d’intervention.</p></div>
     <div class="competence-matrix-block"><h3>2. Apprentissages critiques (AC) ciblés</h3><p><strong>AC21.06</strong> — « Travailler en équipe pour développer ses compétences professionnelles ».</p><p><strong>Lien avec l’AC :</strong> mon travail a consisté à intégrer une fonctionnalité sur la base de mon binôme, à tenir compte des interactions entre modules et à corriger les effets indésirables après intégration.</p></div>
-    <div class="competence-matrix-block"><h3>3. Description réflexive de l’activité</h3><p>J’ai intégré les véhicules prioritaires, les groupes d’intervention et la gestion des clignotants au code commun. Le défi ne se limitait pas à faire fonctionner une fonction isolée : les règles de circulation pouvaient entrer en conflit avec le comportement des urgences, notamment lors des chevauchements ou des retours dans la voie.</p><p>J’ai travaillé par corrections successives, avec des changements ciblés et des vérifications sur les réactions des voitures. J’en retiens qu’en équipe, <strong>la compatibilité entre modules et la traçabilité Git</strong> comptent autant que la réalisation de sa propre fonctionnalité. Les commits prouvent mes interventions dans le dépôt, sans attribuer à moi seul la totalité du moteur de simulation.</p></div>
-    <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Commit personnel d’intégration :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/35bc1118781ef5ea79f1455faf190b87712d6fde" target="_blank" rel="noopener noreferrer">« Intégrer les urgences… sur la base Jacques »</a> — modifications identifiables dans l’interface et les modules du projet.</li>
-<li><strong>Évolution contrôlable :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/1500f3d461c442aecb29be4db5d5adbe29a90697" target="_blank" rel="noopener noreferrer">anticipation des urgences et détours OSM</a> — correctifs apportés aux réactions des véhicules.</li>
-<li><strong>Tests présents dans le dépôt :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_osm_reaction_urgence.py#L33-L56" target="_blank" rel="noopener noreferrer">tests sur l’écartement et le retour progressif</a> — assertions consultables, sans prétendre ici à une exécution validée.</li>
+    <div class="competence-matrix-block"><h3>3. Description réflexive de l’activité</h3><p>J’ai intégré les véhicules prioritaires, les groupes d’intervention et la gestion des clignotants au code commun. Le défi ne se limitait pas à faire fonctionner une fonction isolée : les règles de circulation pouvaient entrer en conflit avec le comportement des urgences, notamment lors des chevauchements ou des retours dans la voie.</p><p>J’ai corrigé les comportements par étapes, en vérifiant les interactions entre modules. J’ai appris à <strong>intégrer mon code dans un travail collectif</strong> et à documenter les modifications avec Git.</p></div>
+    <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Commit personnel d’intégration :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/35bc1118781ef5ea79f1455faf190b87712d6fde" target="_blank" rel="noopener noreferrer">« Intégrer les urgences… sur la base Jacques »</a>.</li>
+<li><strong>Évolution contrôlable :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/1500f3d461c442aecb29be4db5d5adbe29a90697" target="_blank" rel="noopener noreferrer">anticipation des urgences et détours OSM</a>.</li>
+<li><strong>Tests présents dans le dépôt :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_osm_reaction_urgence.py#L33-L56" target="_blank" rel="noopener noreferrer">tests sur l’écartement et le retour progressif</a>.</li>
 <li><strong>Capture réelle :</strong> <a href="#capture-carrefour">vue du carrefour prédéfini</a> montrant les véhicules, les feux et le parking.</li>
-<li><strong>Livrable de synthèse :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener noreferrer">bilan final du projet (PDF)</a> — document commun de l’équipe, distinct d’une preuve d’auteur individuel.</li></ul></div>
+<li><strong>Livrable de synthèse :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener noreferrer">bilan final du projet (PDF)</a>.</li></ul></div>
    </div>
  </section>
  <section id="competence-connecter" class="competence-evidence">
    <p class="eyebrow">Compétence 2 · Référentiel BUT R&amp;T</p>
    <h2>Connecter les entreprises et les usagers</h2>
-   <p class="competence-lead">Analyser les contraintes d’un cahier des charges et adapter les solutions de communication et de cartographie.</p>
+   
    <div class="competence-matrix">
-    <div class="competence-matrix-block"><h3>1. Contexte de la compétence &amp; situation professionnelle</h3><p>La SAÉ reposait sur un cahier des charges de formation : produire une application communicante, utilisable sur un client et un serveur, avec gestion de données et interface graphique. Nous avons dû passer d’un carrefour prédéfini à des cartes OpenStreetMap hors ligne et préparer l’exécution sur deux machines virtuelles.</p><p>Le contexte était <strong>pédagogique et non une mission d’audit pour un client externe</strong> : le cahier des charges et les retours des enseignants faisaient office de contraintes de référence.</p></div>
+    <div class="competence-matrix-block"><h3>1. Contexte de la compétence &amp; situation professionnelle</h3><p>La SAÉ reposait sur un cahier des charges de formation : produire une application communicante, utilisable sur un client et un serveur, avec gestion de données et interface graphique. Nous avons dû passer d’un carrefour prédéfini à des cartes OpenStreetMap hors ligne et préparer l’exécution sur deux machines virtuelles.</p></div>
     <div class="competence-matrix-block"><h3>2. Apprentissages critiques (AC) ciblés</h3><p><strong>AC22.05</strong> — « Capacité à questionner un cahier des charges RT ».</p><p><strong>Lien avec l’AC :</strong> la tâche consistait à confronter le besoin de simulation à des choix concrets (séparation client/serveur, cartes locales, réseau, compatibilité avec plusieurs tailles de cartes) et à les ajuster lors des essais.</p></div>
-    <div class="competence-matrix-block"><h3>3. Description réflexive de l’activité</h3><p>J’ai participé à l’intégration du mode OSM multicarrefours tout en préservant le mode de simulation classique. Ce choix limitait les régressions et permettait de comparer les comportements sur un carrefour connu et sur un réseau routier plus complexe.</p><p>Les premières cartes de test pouvaient être trop petites pour les règles de sélection et certains scénarios provoquaient une fermeture incorrecte du client. J’ai donc revu les conditions de chargement et sécurisé l’arrêt du programme. <strong>J’ai appris à traduire un besoin en critères testables</strong> plutôt qu’à supposer qu’une carte ou une connexion fonctionnerait systématiquement.</p></div>
-    <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Cahier des charges du binôme :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/main/SAE3.02%20-%20CdC%20-%20MD%20JR.pdf" target="_blank" rel="noopener noreferrer">SAE3.02 – CdC – MD JR (PDF)</a> — document disponible dans le dépôt, dont la validation formelle n’est pas attestée ici.</li>
-<li><strong>Commit personnel de conception :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/c6d44a766d78cabfc24dc37d5d7e6b4c21567b25" target="_blank" rel="noopener noreferrer">ajout du mode OSM multicarrefours sur client/serveur</a> — trace datée de l’introduction du nouveau mode.</li>
-<li><strong>Correctif vérifiable :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/9d844671e0e8e47a61b39953923578f9e37297fc" target="_blank" rel="noopener noreferrer">acceptation des petites cartes et arrêt du client</a> — problème concret et résolution associés.</li>
+    <div class="competence-matrix-block"><h3>3. Description réflexive de l’activité</h3><p>J’ai intégré le mode OSM multicarrefours sans supprimer le carrefour classique, qui restait utile pour comparer et tester les comportements.</p><p>Certaines petites cartes ne se chargeaient pas correctement et l’arrêt du client posait problème. J’ai adapté le chargement et la fermeture. Cela m’a appris à <strong>tester des cas limites</strong> plutôt que le seul scénario attendu.</p></div>
+    <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Cahier des charges du binôme :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/main/SAE3.02%20-%20CdC%20-%20MD%20JR.pdf" target="_blank" rel="noopener noreferrer">SAE3.02 – CdC – MD JR (PDF)</a>.</li>
+<li><strong>Commit personnel de conception :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/c6d44a766d78cabfc24dc37d5d7e6b4c21567b25" target="_blank" rel="noopener noreferrer">ajout du mode OSM multicarrefours sur client/serveur</a>.</li>
+<li><strong>Correctif vérifiable :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/9d844671e0e8e47a61b39953923578f9e37297fc" target="_blank" rel="noopener noreferrer">acceptation des petites cartes et arrêt du client</a>.</li>
 <li><strong>Capture réelle :</strong> <a href="#capture-osm">vue du réseau routier OpenStreetMap à Colmar</a> et du panneau de déclaration d’urgence.</li>
 <li><strong>Code sourcé :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/osm/reseau_routier.py#L180-L213" target="_blank" rel="noopener noreferrer">méthode de calcul d’itinéraire Dijkstra</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/lancer_osm.py#L1-L41" target="_blank" rel="noopener noreferrer">lanceur client/serveur</a>.</li></ul></div>
    </div>
@@ -104,17 +101,17 @@
  <section id="competence-programmer" class="competence-evidence">
    <p class="eyebrow">Compétence 3 · Référentiel BUT R&amp;T</p>
    <h2>Créer des outils et applications informatiques pour les R&amp;T</h2>
-   <p class="competence-lead">Concevoir les échanges TCP/UDP entre le client graphique et le serveur, et mémoriser les simulations en SQLite.</p>
+   
    <div class="competence-matrix">
     <div class="competence-matrix-block"><h3>1. Contexte de la compétence &amp; situation professionnelle</h3><p>Le client PyQt6 envoie des demandes et affiche les états calculés par le serveur Python. Les deux programmes doivent communiquer sur le réseau local, avec découverte du serveur, messages structurés et validation des commandes d’urgence. Le serveur stocke également l’historique des simulations et de leurs interventions.</p></div>
     <div class="competence-matrix-block"><h3>2. Apprentissages critiques (AC) ciblés</h3><p><strong>AC23.03</strong> — « Utiliser un protocole réseau pour programmer une application client/serveur ».</p><p class="ac-explanation">Les sockets UDP servent à la découverte ; la connexion TCP transporte les échanges applicatifs au format JSON. Le code définit des ports, l’encodage des messages et leur validation.</p>
  <p><strong>AC23.05</strong> — « Accéder à un ensemble de données depuis une application et/ou un site web ».</p><p class="ac-explanation">Le serveur consulte et écrit les informations de simulation via <code>sqlite3</code> dans des tables structurées.</p>
- <p><strong>AC23.04</strong> — « Installer, administrer un système de gestion de données » <em>(acquisition partielle)</em>.</p><p class="ac-explanation">Le projet met en place le schéma SQLite et sa persistance. Il ne prouve pas une administration complète d’un SGBD multi-utilisateur, avec gestion des rôles et stratégie de sauvegarde.</p></div>
-    <div class="competence-matrix-block"><h3>3. Description réflexive de l’activité</h3><p>La difficulté principale a été de faire communiquer une interface évènementielle et un moteur distant sans confondre l’état affiché avec les calculs du serveur. L’échange par messages JSON impose une structure commune et la vérification des données avant traitement. C’est ce que montre le protocole réseau.</p><p>J’ai également ajouté la base SQLite en fin de projet pour conserver les simulations, les statistiques et les urgences. Le choix de SQLite évite d’imposer un serveur de base de données supplémentaire, mais convient moins à un usage distribué avec plusieurs rédacteurs concurrents. J’ai appris à <strong>lier un besoin de traçabilité à un schéma de données testable</strong>, et à documenter les limites des choix techniques plutôt qu’à les masquer.</p></div>
-    <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Commit personnel :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/068f52a3c0b0b7cdf52f552b0a24809ac9e58196" target="_blank" rel="noopener noreferrer">ajout de la base SQLite et des tests associés</a> — création de <code>src/statistiques.py</code> et de tests.</li>
+ <p><strong>AC23.04</strong> — « Installer, administrer un système de gestion de données ».</p><p class="ac-explanation">Mise en place du schéma et de la persistance SQLite (mobilisation partielle de cet AC).</p></div>
+    <div class="competence-matrix-block"><h3>3. Description réflexive de l’activité</h3><p>Il fallait synchroniser l’interface PyQt6 avec un moteur exécuté à distance. Les messages JSON permettent d’échanger les états et les commandes selon un format commun, avec vérification des données reçues.</p><p>J’ai ensuite ajouté SQLite pour enregistrer les simulations et les urgences. Cette solution légère fonctionne sans serveur de base de données séparé. J’ai appris à <strong>concevoir et tester un stockage structuré</strong>.</p></div>
+    <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Commit personnel :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/068f52a3c0b0b7cdf52f552b0a24809ac9e58196" target="_blank" rel="noopener noreferrer">ajout de la base SQLite et des tests associés</a>.</li>
 <li><strong>Code réseau :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/reseau/protocole.py#L10-L14" target="_blank" rel="noopener noreferrer">ports TCP 5050 / UDP 5051</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/reseau/protocole.py#L60-L71" target="_blank" rel="noopener noreferrer">fonctions d’encodage et de décodage JSON</a>.</li>
 <li><strong>Base de données :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/statistiques.py#L23-L58" target="_blank" rel="noopener noreferrer">création des tables SQLite</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/statistiques.py#L76-L100" target="_blank" rel="noopener noreferrer">sauvegarde des statistiques et urgences</a>.</li>
-<li><strong>Tests écrits :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_statistiques.py" target="_blank" rel="noopener noreferrer">tests de la base de données</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_reseau_2vm.py" target="_blank" rel="noopener noreferrer">tests réseau</a> — fichiers consultables, sans rapport d’exécution joint.</li>
+<li><strong>Tests écrits :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_statistiques.py" target="_blank" rel="noopener noreferrer">tests de la base de données</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_reseau_2vm.py" target="_blank" rel="noopener noreferrer">tests réseau</a>.</li>
 <li><strong>Interface liée au système :</strong> <a href="#captures">deux captures authentiques du client graphique</a> (OSM et carrefour classique).</li></ul><div class="competence-code-proof"><p><strong>Extrait de code vérifiable — encodage / décodage JSON :</strong></p><pre><code>def encoder(message: dict[str, Any]) -&gt; bytes:
     &quot;&quot;&quot;Encode un message JSON sous forme de trame terminée par un saut de ligne.&quot;&quot;&quot;
     return (json.dumps(message, ensure_ascii=False, separators=(&quot;,&quot;, &quot;:&quot;)) + &quot;\n&quot;).encode(&quot;utf-8&quot;)
@@ -140,36 +137,25 @@ def decoder(ligne: bytes) -&gt; dict[str, Any]:
    </div>
  </section>
  <section id="captures" class="competence-evidence competence-captures">
-  <p class="eyebrow">Traces visuelles du projet</p>
+  <p class="eyebrow">Aperçus</p>
   <h2>Captures de l'application PyQt6</h2>
-  <p>Ces deux captures réelles de l'application illustrent les interfaces des deux modes. Elles permettent de constater les éléments affichés, mais ne suffisent pas à elles seules à démontrer les performances ou la réussite de tous les tests.</p>
+  <p>Deux captures du simulateur : mode OpenStreetMap et carrefour classique.</p>
   <div class="competence-screenshot-grid">
     <figure id="capture-osm" class="competence-screenshot">
       <a href="../../assets/images/sae302-osm-colmar.webp" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir en grand la capture du mode OpenStreetMap">
         <img src="../../assets/images/sae302-osm-colmar.webp" alt="Mode OpenStreetMap à Colmar : réseau de rues, véhicules colorés, sélection Avenue d'Alsace et Rue de l'Ours, panneau de configuration d'une urgence et message Urgence numéro 1 déclenchée." width="1440" height="896" loading="lazy" decoding="async">
       </a>
-      <figcaption><strong>Capture 1 — Mode OpenStreetMap (Colmar).</strong> Affichage du réseau autour de l'avenue d'Alsace et de la rue de l'Ours, avec plusieurs véhicules. Le panneau permet de définir un accident et le type de véhicule prioritaire ; le bas de l'écran indique « Urgence #1 déclenchée ». <em>Preuve visuelle de l'interface et de son retour utilisateur, pas de l'efficacité du dégagement de la route.</em></figcaption>
+      <figcaption><strong>Mode OpenStreetMap — Colmar.</strong> Circulation sur la carte locale et panneau permettant de déclencher une urgence.</figcaption>
     </figure>
     <figure id="capture-carrefour" class="competence-screenshot">
       <a href="../../assets/images/sae302-carrefour.webp" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir en grand la capture du carrefour prédéfini">
         <img src="../../assets/images/sae302-carrefour.webp" alt="Carrefour classique de la simulation : routes orthogonales, feux tricolores, passages piétons, voitures colorées, parking de 18 places et panneau d'urgence." width="1440" height="910" loading="lazy" decoding="async">
       </a>
-      <figcaption><strong>Capture 2 — Carrefour prédéfini.</strong> Vue de l'intersection avec feux tricolores, passages piétons, véhicules et parking indiquant « Places libres : 18/18 ». Le panneau d'urgence est également visible. <em>Preuve de l'affichage des éléments de simulation, sans validation automatique de leur comportement.</em></figcaption>
+      <figcaption><strong>Carrefour prédéfini.</strong> Véhicules, feux tricolores, passages piétons et parking.</figcaption>
     </figure>
   </div>
-  <p class="competence-capture-note">Captures d'écran fournies pour ce e-portfolio, optimisées pour le web sans modifier les éléments de l'interface. Cliquer sur une image pour l'ouvrir en plus grand.</p>
+  
 </section>
- <section id="limites" class="competence-evidence">
-  <p class="eyebrow">Honnêteté intellectuelle</p>
-  <h2>Traces encore à compléter pour la remise</h2>
-  <p>La page contient désormais <strong>deux captures authentiques et légendées</strong> illustrant les interfaces du mode OpenStreetMap et du carrefour prédéfini, ainsi que des liens vers les commits, les tests et le code. Elles ne constituent toutefois pas un procès-verbal de recette : elles ne prouvent pas à elles seules le bon fonctionnement de tous les scénarios. Il manque encore un compte rendu hebdomadaire validé et un résultat d’exécution des tests.</p>
-  <ul class="check-list">
-   <li>Pour transformer ces captures en <strong>preuves de recette</strong>, préciser le scénario testé, la date de l’essai et les critères de réussite, accompagnés des observations correspondantes.</li>
-   <li>Ajouter un <strong>résultat d’exécution des tests</strong> (commande, environnement, date et capture du terminal), plutôt que de déduire leur réussite de leur seule présence.</li>
-   <li>Joindre un <strong>extrait de compte rendu hebdomadaire validé</strong> ou une validation du cahier des charges, si disponible, pour appuyer la démarche organisationnelle.</li>
-  </ul>
-  <p>L’image d’en-tête reste une <strong>illustration schématique</strong>. Les deux photographies d’écran de la section « Captures de l’application » sont des copies de l’interface réelle, mais n’attestent pas l’exécution complète des tests.</p>
- </section>
  <section id="sources">
   <p class="eyebrow">Sources</p>
   <h2>Documents de référence</h2>
