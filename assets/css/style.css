@@ -1090,3 +1090,36 @@ p { color: var(--text-soft); }
 .competence-figure-caption { padding-top: .8rem; color: var(--text-soft); font-size: .85rem; text-align: center; }
 .competence-source { font-size: .85rem; }
 @media (max-width: 720px) { .competence-matrix-block { padding: 1.1rem; } .competence-code-proof pre { font-size: .76rem; } }
+
+/* Captures d'écran authentiques — SAÉ3.02 */
+.competence-screenshot-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.8rem;
+  margin-top: 1.6rem;
+}
+.competence-screenshot {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.competence-screenshot a {
+  display: block;
+  line-height: 0;
+}
+.competence-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--border);
+  transition: filter .2s ease;
+}
+.competence-screenshot a:hover img { filter: brightness(.95); }
+.competence-screenshot a:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.competence-screenshot figcaption { padding: 1rem 1.25rem 1.2rem; line-height: 1.6; font-size: .95rem; }
+.competence-screenshot figcaption strong { display: block; margin-bottom: .3rem; }
+.competence-screenshot figcaption em { display: block; margin-top: .5rem; color: var(--text-soft); }
+.competence-capture-note { font-size: .88rem; color: var(--text-soft); }
+.competence-screenshot[id] { scroll-margin-top: 110px; }

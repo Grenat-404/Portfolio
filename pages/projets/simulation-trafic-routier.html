@@ -59,6 +59,7 @@
  <a href="#competence-administrer">Compétence 1 · Administrer</a>
  <a href="#competence-connecter">Compétence 2 · Connecter</a>
  <a href="#competence-programmer">Compétence 3 · Programmer</a>
+ <a href="#captures">Captures de l’application</a>
  <a href="#limites">Preuves à compléter</a>
  <a href="#sources">Référentiel et sources</a>
 </aside>
@@ -81,6 +82,7 @@
     <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Commit personnel d’intégration :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/35bc1118781ef5ea79f1455faf190b87712d6fde" target="_blank" rel="noopener noreferrer">« Intégrer les urgences… sur la base Jacques »</a> — modifications identifiables dans l’interface et les modules du projet.</li>
 <li><strong>Évolution contrôlable :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/1500f3d461c442aecb29be4db5d5adbe29a90697" target="_blank" rel="noopener noreferrer">anticipation des urgences et détours OSM</a> — correctifs apportés aux réactions des véhicules.</li>
 <li><strong>Tests présents dans le dépôt :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_osm_reaction_urgence.py#L33-L56" target="_blank" rel="noopener noreferrer">tests sur l’écartement et le retour progressif</a> — assertions consultables, sans prétendre ici à une exécution validée.</li>
+<li><strong>Capture réelle :</strong> <a href="#capture-carrefour">vue du carrefour prédéfini</a> montrant les véhicules, les feux et le parking.</li>
 <li><strong>Livrable de synthèse :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener noreferrer">bilan final du projet (PDF)</a> — document commun de l’équipe, distinct d’une preuve d’auteur individuel.</li></ul></div>
    </div>
  </section>
@@ -95,6 +97,7 @@
     <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Cahier des charges du binôme :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/main/SAE3.02%20-%20CdC%20-%20MD%20JR.pdf" target="_blank" rel="noopener noreferrer">SAE3.02 – CdC – MD JR (PDF)</a> — document disponible dans le dépôt, dont la validation formelle n’est pas attestée ici.</li>
 <li><strong>Commit personnel de conception :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/c6d44a766d78cabfc24dc37d5d7e6b4c21567b25" target="_blank" rel="noopener noreferrer">ajout du mode OSM multicarrefours sur client/serveur</a> — trace datée de l’introduction du nouveau mode.</li>
 <li><strong>Correctif vérifiable :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/9d844671e0e8e47a61b39953923578f9e37297fc" target="_blank" rel="noopener noreferrer">acceptation des petites cartes et arrêt du client</a> — problème concret et résolution associés.</li>
+<li><strong>Capture réelle :</strong> <a href="#capture-osm">vue du réseau routier OpenStreetMap à Colmar</a> et du panneau de déclaration d’urgence.</li>
 <li><strong>Code sourcé :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/osm/reseau_routier.py#L180-L213" target="_blank" rel="noopener noreferrer">méthode de calcul d’itinéraire Dijkstra</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/lancer_osm.py#L1-L41" target="_blank" rel="noopener noreferrer">lanceur client/serveur</a>.</li></ul></div>
    </div>
  </section>
@@ -111,7 +114,8 @@
     <div class="competence-matrix-block"><h3>4. Liste des traces et preuves vérifiables</h3><ul class="competence-proof-list"><li><strong>Commit personnel :</strong> <a href="https://github.com/Grenat-404/SAE3.02/commit/068f52a3c0b0b7cdf52f552b0a24809ac9e58196" target="_blank" rel="noopener noreferrer">ajout de la base SQLite et des tests associés</a> — création de <code>src/statistiques.py</code> et de tests.</li>
 <li><strong>Code réseau :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/reseau/protocole.py#L10-L14" target="_blank" rel="noopener noreferrer">ports TCP 5050 / UDP 5051</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/reseau/protocole.py#L60-L71" target="_blank" rel="noopener noreferrer">fonctions d’encodage et de décodage JSON</a>.</li>
 <li><strong>Base de données :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/statistiques.py#L23-L58" target="_blank" rel="noopener noreferrer">création des tables SQLite</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/statistiques.py#L76-L100" target="_blank" rel="noopener noreferrer">sauvegarde des statistiques et urgences</a>.</li>
-<li><strong>Tests écrits :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_statistiques.py" target="_blank" rel="noopener noreferrer">tests de la base de données</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_reseau_2vm.py" target="_blank" rel="noopener noreferrer">tests réseau</a> — fichiers consultables, sans rapport d’exécution joint.</li></ul><div class="competence-code-proof"><p><strong>Extrait de code vérifiable — encodage / décodage JSON :</strong></p><pre><code>def encoder(message: dict[str, Any]) -&gt; bytes:
+<li><strong>Tests écrits :</strong> <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_statistiques.py" target="_blank" rel="noopener noreferrer">tests de la base de données</a> et <a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/tests/test_reseau_2vm.py" target="_blank" rel="noopener noreferrer">tests réseau</a> — fichiers consultables, sans rapport d’exécution joint.</li>
+<li><strong>Interface liée au système :</strong> <a href="#captures">deux captures authentiques du client graphique</a> (OSM et carrefour classique).</li></ul><div class="competence-code-proof"><p><strong>Extrait de code vérifiable — encodage / décodage JSON :</strong></p><pre><code>def encoder(message: dict[str, Any]) -&gt; bytes:
     &quot;&quot;&quot;Encode un message JSON sous forme de trame terminée par un saut de ligne.&quot;&quot;&quot;
     return (json.dumps(message, ensure_ascii=False, separators=(&quot;,&quot;, &quot;:&quot;)) + &quot;\n&quot;).encode(&quot;utf-8&quot;)
 
@@ -135,16 +139,36 @@ def decoder(ligne: bytes) -&gt; dict[str, Any]:
             &quot;&quot;&quot;)</code></pre><p class="competence-source"><a href="https://github.com/Grenat-404/SAE3.02/blob/a8f26f47941d4d6ed146f8054f0e075bb39d83b4/src/statistiques.py#L24-L33" target="_blank" rel="noopener noreferrer">Source Python exacte, lignes 24 à 33</a></p></div></div>
    </div>
  </section>
+ <section id="captures" class="competence-evidence competence-captures">
+  <p class="eyebrow">Traces visuelles du projet</p>
+  <h2>Captures de l'application PyQt6</h2>
+  <p>Ces deux captures réelles de l'application illustrent les interfaces des deux modes. Elles permettent de constater les éléments affichés, mais ne suffisent pas à elles seules à démontrer les performances ou la réussite de tous les tests.</p>
+  <div class="competence-screenshot-grid">
+    <figure id="capture-osm" class="competence-screenshot">
+      <a href="../../assets/images/sae302-osm-colmar.webp" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir en grand la capture du mode OpenStreetMap">
+        <img src="../../assets/images/sae302-osm-colmar.webp" alt="Mode OpenStreetMap à Colmar : réseau de rues, véhicules colorés, sélection Avenue d'Alsace et Rue de l'Ours, panneau de configuration d'une urgence et message Urgence numéro 1 déclenchée." width="1440" height="896" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>Capture 1 — Mode OpenStreetMap (Colmar).</strong> Affichage du réseau autour de l'avenue d'Alsace et de la rue de l'Ours, avec plusieurs véhicules. Le panneau permet de définir un accident et le type de véhicule prioritaire ; le bas de l'écran indique « Urgence #1 déclenchée ». <em>Preuve visuelle de l'interface et de son retour utilisateur, pas de l'efficacité du dégagement de la route.</em></figcaption>
+    </figure>
+    <figure id="capture-carrefour" class="competence-screenshot">
+      <a href="../../assets/images/sae302-carrefour.webp" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir en grand la capture du carrefour prédéfini">
+        <img src="../../assets/images/sae302-carrefour.webp" alt="Carrefour classique de la simulation : routes orthogonales, feux tricolores, passages piétons, voitures colorées, parking de 18 places et panneau d'urgence." width="1440" height="910" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>Capture 2 — Carrefour prédéfini.</strong> Vue de l'intersection avec feux tricolores, passages piétons, véhicules et parking indiquant « Places libres : 18/18 ». Le panneau d'urgence est également visible. <em>Preuve de l'affichage des éléments de simulation, sans validation automatique de leur comportement.</em></figcaption>
+    </figure>
+  </div>
+  <p class="competence-capture-note">Captures d'écran fournies pour ce e-portfolio, optimisées pour le web sans modifier les éléments de l'interface. Cliquer sur une image pour l'ouvrir en plus grand.</p>
+</section>
  <section id="limites" class="competence-evidence">
   <p class="eyebrow">Honnêteté intellectuelle</p>
   <h2>Traces encore à compléter pour la remise</h2>
-  <p>Les liens vers le code, les commits et les tests constituent des preuves consultables. En revanche, <strong>le dépôt ne contient pas de véritables captures de recette que je puisse attribuer et légender</strong>, ni de compte rendu hebdomadaire signé ou validé permettant de démontrer l’ensemble des échanges avec les encadrants.</p>
+  <p>La page contient désormais <strong>deux captures authentiques et légendées</strong> illustrant les interfaces du mode OpenStreetMap et du carrefour prédéfini, ainsi que des liens vers les commits, les tests et le code. Elles ne constituent toutefois pas un procès-verbal de recette : elles ne prouvent pas à elles seules le bon fonctionnement de tous les scénarios. Il manque encore un compte rendu hebdomadaire validé et un résultat d’exécution des tests.</p>
   <ul class="check-list">
-   <li>Ajouter une <strong>capture réelle légendée</strong> du carrefour, du panneau d’urgence et du mode OSM, en précisant la date, le scénario testé et le résultat observé.</li>
+   <li>Pour transformer ces captures en <strong>preuves de recette</strong>, préciser le scénario testé, la date de l’essai et les critères de réussite, accompagnés des observations correspondantes.</li>
    <li>Ajouter un <strong>résultat d’exécution des tests</strong> (commande, environnement, date et capture du terminal), plutôt que de déduire leur réussite de leur seule présence.</li>
    <li>Joindre un <strong>extrait de compte rendu hebdomadaire validé</strong> ou une validation du cahier des charges, si disponible, pour appuyer la démarche organisationnelle.</li>
   </ul>
-  <p>L’image d’en-tête du projet est une <strong>illustration schématique</strong> et ne doit pas être présentée comme une capture de recette.</p>
+  <p>L’image d’en-tête reste une <strong>illustration schématique</strong>. Les deux photographies d’écran de la section « Captures de l’application » sont des copies de l’interface réelle, mais n’attestent pas l’exécution complète des tests.</p>
  </section>
  <section id="sources">
   <p class="eyebrow">Sources</p>
