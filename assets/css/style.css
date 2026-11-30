@@ -1068,3 +1068,25 @@ p { color: var(--text-soft); }
     height: 200px;
   }
 }
+
+
+/* E-portfolio de compétences (SAÉ3.02) */
+.competence-portfolio .competence-evidence { scroll-margin-top: 110px; padding-top: 2rem; }
+.competence-portfolio .competence-evidence > h2 { margin-bottom: 1.1rem; }
+.competence-lead { font-size: 1.02rem; color: var(--text-soft); }
+.competence-matrix { display: grid; gap: 1.2rem; margin-top: 2rem; }
+.competence-matrix-block { padding: clamp(1.2rem, 3vw, 2rem); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.competence-matrix-block h3 { margin: 0 0 1rem; font-size: clamp(1.05rem, 2vw, 1.35rem); }
+.competence-matrix-block p { margin: .75rem 0 0; }
+.competence-matrix-block p:first-of-type { margin-top: 0; }
+.competence-proof-list { margin: .5rem 0 0; padding-left: 1.4rem; display: grid; gap: .85rem; list-style: disc; }
+.competence-proof-list li { padding-left: .1rem; }
+.competence-proof-list a, .competence-matrix-block p a { font-weight: 750; text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.competence-matrix-block .ac-explanation { padding-left: 1rem; border-left: 3px solid var(--accent); margin: .45rem 0 1.4rem; }
+.competence-matrix-block code { font-size: .92em; }
+.competence-code-proof { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.competence-code-proof pre { margin: .8rem 0 .4rem; padding: 1.15rem; overflow-x: auto; border-radius: var(--radius-sm); background: #19252b; color: #eaf5ee; font-size: .85rem; line-height: 1.5; text-align: left; }
+.competence-code-proof pre code { color: inherit; background: none; white-space: pre; }
+.competence-figure-caption { padding-top: .8rem; color: var(--text-soft); font-size: .85rem; text-align: center; }
+.competence-source { font-size: .85rem; }
+@media (max-width: 720px) { .competence-matrix-block { padding: 1.1rem; } .competence-code-proof pre { font-size: .76rem; } }
